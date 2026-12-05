@@ -10,9 +10,9 @@
   },
   "dependencies": {
     "@nestjs/graphql": "14.0.3",
-    "@sumup/sdk": "0.2.1",
-    "@vendure/admin-ui-plugin": "3.8.0",
-    "@vendure/core": "3.8.0",
+    "@sumup/sdk": "0.2.5",
+    "@vendure/admin-ui-plugin": "3.8.2",
+    "@vendure/core": "3.8.2",
     "pg": "8.23.1",
     "reflect-metadata": "0.2.2",
     "ts-node": "10.9.2",
