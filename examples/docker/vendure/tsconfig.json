@@ -5,7 +5,8 @@
     "moduleResolution": "node",
     "baseUrl": ".",
     "paths": {
-      "@sumup/vendure-plugin": ["../../../src/index.ts"]
+      "@sumup/vendure-plugin": ["../../../src/index.ts"],
+      "@vendure/core": ["./node_modules/@vendure/core"]
     },
     "strict": true,
     "skipLibCheck": true,
