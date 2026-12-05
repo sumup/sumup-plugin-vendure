@@ -31,6 +31,12 @@
   "engines": {
     "node": ">=20"
   },
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "^22.15.0 || ^24.0.0 || >=26.0.0"
+    }
+  },
   "publishConfig": {
     "provenance": true,
     "access": "public"
@@ -69,6 +75,6 @@
     "@vendure/testing": "3.7.2",
     "sql.js": "1.14.1",
     "typescript": "7.0.2",
-    "vitest": "4.1.11"
+    "vitest": "5.0.5"
   }
 }
