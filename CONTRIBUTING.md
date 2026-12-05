@@ -14,7 +14,7 @@ Edit files in `src/` and rebuild to update `dist/`. Do not edit generated files.
 
 ## Development
 
-Use Node.js 22.15 or later and npm 11 for development.
+Use npm 11 with Node.js 22 (22.15 or later), 24, or 26 and later.
 
 Install the locked dependencies:
 

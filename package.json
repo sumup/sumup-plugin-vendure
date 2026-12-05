@@ -31,6 +31,12 @@
   "engines": {
     "node": ">=20"
   },
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "^22.15.0 || ^24.0.0 || >=26.0.0"
+    }
+  },
   "publishConfig": {
     "provenance": true,
     "access": "public"
