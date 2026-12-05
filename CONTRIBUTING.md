@@ -14,7 +14,7 @@ Edit files in `src/` and rebuild to update `dist/`. Do not edit generated files.
 
 ## Development
 
-Run the development checks with Node.js 22.12 or later, as required by Vitest.
+Use Node.js 22.12 or later for Vitest and npm 11 to install the locked dependencies.
 
 Install the locked dependencies:
 
