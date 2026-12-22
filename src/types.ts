@@ -103,6 +103,7 @@ export type SumUpClient = {
   ): Promise<Checkout>
   retrieveCheckout(checkoutId: string): Promise<CheckoutSuccess>
   deactivateCheckout(checkoutId: string): Promise<Checkout>
+  /** Accepts a refund in major currency units, or no amount for a full refund. */
   refundTransaction(
     merchantCode: string,
     transactionId: string,

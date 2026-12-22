@@ -46,7 +46,7 @@ export class SumUpApiClient implements SumUpClient {
     await this.client.transactions.refund(
       merchantCode,
       transactionId,
-      amount === undefined ? undefined : { amount }
+      amount === undefined ? undefined : { amount: Math.round(amount * 100) }
     )
   }
 }
