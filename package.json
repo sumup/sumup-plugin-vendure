@@ -62,7 +62,7 @@
     "test": "npm run build && vitest run --passWithNoTests"
   },
   "dependencies": {
-    "@sumup/sdk": "0.2.2"
+    "@sumup/sdk": "0.2.5"
   },
   "peerDependencies": {
     "@vendure/core": "^3.6.4"
