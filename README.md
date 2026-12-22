@@ -52,6 +52,7 @@ Set `returnUrl` to your Vendure server's public `/payments/sumup/webhook` URL so
 ## Create the Payment Method
 
 Create and enable a payment method in the Vendure Admin UI:
+
 - `Code`: `sumup`
 - `Handler`: `sumup`
 
