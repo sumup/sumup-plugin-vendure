@@ -9,13 +9,13 @@
     "typecheck": "tsc --noEmit -p tsconfig.json"
   },
   "dependencies": {
-    "@nestjs/graphql": "14.0.3",
-    "@sumup/sdk": "0.2.5",
-    "@vendure/admin-ui-plugin": "3.8.2",
-    "@vendure/core": "3.8.2",
+    "@nestjs/graphql": "14.3.0",
+    "@sumup/sdk": "0.2.6",
+    "@vendure/admin-ui-plugin": "3.9.0",
+    "@vendure/core": "3.9.0",
     "pg": "8.23.1",
     "reflect-metadata": "0.2.2",
     "ts-node": "10.9.2",
-    "typescript": "6.0.3"
+    "typescript": "7.1.2"
   }
 }
